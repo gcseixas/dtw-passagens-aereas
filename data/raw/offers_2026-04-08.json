@@ -1,0 +1,26 @@
+[
+  {
+    "origin": "GRU",
+    "destination": "LIS",
+    "departure_date": "2026-04-08",
+    "return_date": null,
+    "airline": "TAP",
+    "price": 4120.55,
+    "currency": "BRL",
+    "stops": 0,
+    "flight_number": "TP88",
+    "source": "sample-seed"
+  },
+  {
+    "origin": "GIG",
+    "destination": "MIA",
+    "departure_date": "2026-04-08",
+    "return_date": null,
+    "airline": "American Airlines",
+    "price": 3899.9,
+    "currency": "BRL",
+    "stops": 1,
+    "flight_number": "AA906",
+    "source": "sample-seed"
+  }
+]
